@@ -20,9 +20,9 @@ Listos para usar en **menús de consola**, **documentación**, **proyectos en Gi
 ```
 ➕ ➖ ✖️ ➗  
 ✔️ ✅ ☑️ ❌ ❎  
-✏️ 🖊️ 🖋️ 📝  
-🔄 🔁 🔃  
-♻️ 🔃 🔄 🔂  
+✏️ 📝  
+🔃  
+♻️ 🔃  
 ⛔ 🚫 ❗ ❕ ❓ ❔  
 ```
 
@@ -30,7 +30,7 @@ Listos para usar en **menús de consola**, **documentación**, **proyectos en Gi
 
 ## 🔹 Organización y Documentos
 ```
-📋 📌 📍 📂 📁 🗂️  
+📋 📌 📍 📂 📁   
 📝 📄 📜 📃 📑  
 📚 📒 📓 📔  
 🗒️ 📰  
@@ -40,8 +40,8 @@ Listos para usar en **menús de consola**, **documentación**, **proyectos en Gi
 
 ## 🔹 Estados y Alertas
 ```
-⚠️ 🚸 ⛔ ❗ ❕ ℹ️  
-🔴 🟠 🟡 🟢 🔵 🟣 ⚫ ⚪  
+⚠️ ⛔ ❗ ❕ ℹ️  
+🔴 🔵  ⚫ ⚪  
 ⏳ ⌛ ⌚  
 🚨 🔔 🔕  
 ```
@@ -50,10 +50,10 @@ Listos para usar en **menús de consola**, **documentación**, **proyectos en Gi
 
 ## 🔹 Herramientas y Tecnología
 ```
-🛠️ ⚙️ 🔧 🔨 🪛  
-💻 🖥️ 🖱️ ⌨️ 🖲️  
+⚙️ 🔧 🔨   
+💻 ⌨️   
 📱 📲  
-💾 🖨️ 📷  
+💾 📷  
 🔍 🔎  
 ```
 
@@ -70,12 +70,12 @@ Listos para usar en **menús de consola**, **documentación**, **proyectos en Gi
 
 ## 🔹 Caras y Reacciones
 ```
-😀 😃 😄 😁 😆 😅 😂 🤣  
-🙂 🙃 😉 😊 😇 😍 🥰 🤩  
-🤔 🤨 😐 😑 😶 🙄 😏  
-😒 😞 😔 😟 😕 🙁 ☹️  
-😭 😢 🥺  
-👍 👎 👌 🤌 🤙 🤟 ✌️  
+😃 😄 😁 😆 😅 😂   
+😉 😊 😇 😍   
+😐 😶 😏  
+😒 😞 😔 ☹️  
+😭 😢   
+👍 👎 👌  ✌️  
 👏 🙌 🙏  
 ```
 
@@ -83,9 +83,9 @@ Listos para usar en **menús de consola**, **documentación**, **proyectos en Gi
 
 ## 🔹 Transporte y Lugares
 ```
-🚗 🚙 🚌 🚎 🚕 🚖 🚛 🚚  
-🚲 🛵 🏍️ 🚤 ✈️ 🛫 🛬  
-🚉 🚂 🚄 🚅 🚊  
+🚗 🚙 🚌  🚕 🚚  
+🚲  🚤 ✈️   
+🚉  🚄 🚅   
 ```
 
 ---
